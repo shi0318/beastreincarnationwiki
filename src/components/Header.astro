@@ -3,7 +3,7 @@ import { SITE, NAV } from '../data/site';
 ---
 
 <header class="sticky top-0 z-50 border-b border-ash-800 bg-ash-950/85 backdrop-blur">
-  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5">
+  <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-4 py-3.5 md:flex-row md:items-center">
     <a href="/" class="group flex items-center gap-2.5">
       <span
         class="flex h-9 w-9 items-center justify-center rounded-md bg-ember-600 font-display text-lg font-bold text-ash-950 transition-colors group-hover:bg-ember-500"
@@ -17,13 +17,13 @@ import { SITE, NAV } from '../data/site';
     </a>
 
     <nav aria-label="Primary">
-      <ul class="flex items-center gap-1 text-sm font-medium">
+      <ul class="flex flex-wrap items-center gap-1 text-sm font-medium md:flex-nowrap">
         {
           NAV.map((item) => (
             <li>
               <a
                 href={item.href}
-                class="rounded-md px-3 py-2 text-ash-300 transition-colors hover:bg-ash-800 hover:text-ash-50"
+                class="inline-block whitespace-nowrap rounded-md px-2 py-1.5 text-ash-300 transition-colors hover:bg-ash-800 hover:text-ash-50 md:px-3 md:py-2"
               >
                 {item.label}
               </a>

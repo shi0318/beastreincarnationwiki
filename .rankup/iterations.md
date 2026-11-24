@@ -34,3 +34,9 @@ Added one original English article over 1,000 body words, with local game images
 ## 2026-11-12 — one new article
 
 Added one 1000+ word English article with local game imagery, guide-directory entry, canonical, dated sitemap metadata and relevant internal links. Exact-title/intent comparison and official/community evidence retained in workspace _hot-research/2026-11-12/a. Build, existing tests and generated-page checks pass. No measured search-volume claim; Beast specific topic has no verified recent activity.
+
+## 2026-11-24 — v1.1.02 guide refresh
+
+- Existing guide `/guides/beast-reincarnation-v1-1-02-update-guide/` now gives a platform build check, a one-ingredient Grow Chamber test, a Rangifer retest and New Game Plus route decisions. The October 25 Pacific patch is the latest in Fictions’ patch index and ends the scheduled patch cadence. Its platform labels are PS5 v1.013.000 and Xbox Series and Steam v1.1.02. The publisher's August current-version support entry still lists an older build. Use the dated patch notes and title-screen label for this check. [Fictions patch notes](https://support.fictions.com/hc/en-us/articles/56607392824467--BOR-Patch-Notes-v1-1-02-v1-013-000)
+- Game launch was August 4, 2026 on PS5, Xbox Series and PC. The article retains the existing credited game screenshot. Crop counts and timings, combat frame values and carryover categories beyond equipment, outfits and skins require build-specific confirmation. [Xbox release listing](https://www.xbox.com/en-US/games/beast-of-reincarnation) · [PS5 publisher page](https://beast-of-reincarnation.happinet-games.com/)
+- The mobile check found the shared primary navigation forced a 393 px viewport to a 691 px document width. The existing links now wrap below the brand on small screens. The media check covered the existing Steam asset's provenance and loading.
