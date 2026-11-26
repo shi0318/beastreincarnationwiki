@@ -18,6 +18,8 @@ Beyond mechanics, Game Freak and Fictions have confirmed who voices Beast of Rei
 
 ## The Japanese voice cast
 
+For the in-game menu path, see [how to switch voice language and choose cutscene FPS](/guides/beast-of-reincarnation-voice-language-and-cutscene-fps/).
+
 During the **PC Gaming Show** on 7 June 2026, an interview with the director aired alongside new gameplay and, notably, the **Japanese voice cast**:
 
 - **Yui Ishikawa** voices protagonist **Emma**. She is widely known as **2B in *NieR: Automata*** and **Mikasa Ackerman in *Attack on Titan*** — a marquee casting for the lead.
