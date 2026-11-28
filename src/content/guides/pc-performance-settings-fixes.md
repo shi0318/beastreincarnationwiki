@@ -121,6 +121,8 @@ Most Intel owners (12th, 13th, 14th-gen) in the thread reported **no issues at a
 
 ## Steam Deck: not Verified yet
 
+For Valve's current badge, the v1.1.02 loading changes and a handheld retest route, see the [Steam Deck compatibility guide](/guides/beast-of-reincarnation-steam-deck-compatibility/).
+
 This one has a **first-party answer**. In the Steam Deck thread, a poster identifying as being on the team ("Sam") wrote:
 
 > "It is not currently Verified and the experience is not ideal right now. We're hoping to address this and resubmit for a second Deck review soon… we're aware of the issues and working to fix them."
