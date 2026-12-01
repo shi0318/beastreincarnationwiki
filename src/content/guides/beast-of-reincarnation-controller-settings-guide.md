@@ -7,14 +7,14 @@ keyword: "beast of reincarnation controller settings"
 image: "beast-of-reincarnation-emma-parry-flower-beast.webp"
 imageAlt: "Emma holding her sword ready against a flower-covered Malefect in Beast of Reincarnation"
 publishDate: 2026-08-31
-updateDate: 2026-09-03
+updateDate: 2026-11-30
 order: 2
 featured: false
 preview: false
 source: official
 ---
 
-**Beast of Reincarnation** released on **August 4, 2026** and is now on **v1.0.10**. If your inputs feel different after updating, this guide shows where to look, which settings and input behaviours each patch actually changed, and how to test one change at a time. When a button layout is not confirmed here, use the exact prompt shown by your current game menu.
+**Beast of Reincarnation** released on **August 4, 2026**. If your inputs feel different after updating, this guide shows where to look, which settings and input behaviours the early patches changed, and how to test one change at a time. If you use a DualSense on Steam, the [PC DualSense guide](/guides/beast-of-reincarnation-dualsense-pc-guide/) covers PlayStation icons and the touchpad controls added in v1.1.02.
 
 <figure>
   <img src="/images/beast-of-reincarnation-emma-parry-flower-beast.webp" alt="Emma holding her sword ready against a flower-covered Malefect in Beast of Reincarnation" width="1600" height="900" loading="lazy" decoding="async" />
@@ -41,7 +41,7 @@ The names above describe the settings that are recorded for the shipped game. Th
 
 ## Input changes in v1.0.9 and v1.0.10
 
-Two later patches changed how inputs behave rather than what the menu contains, so a settings check alone will not reveal them. The current version is **v1.0.10**, published August 31, 2026.
+Two August patches changed how inputs behave in the field. **v1.0.10** was published August 31, 2026.
 
 **v1.0.10 — four input behaviour changes:**
 
