@@ -7,6 +7,7 @@ keyword: "beast of reincarnation save file backup"
 image: "beast-of-reincarnation-emma-koo-river-exploration.webp"
 imageAlt: "Emma and Koo exploring a river route in Beast of Reincarnation"
 publishDate: "2026-10-28"
+updateDate: "2026-12-13"
 order: 1
 featured: false
 preview: false
@@ -15,7 +16,7 @@ source: official
 
 If you are about to begin a second playthrough, troubleshoot a crash, or install a community fix, take a moment to protect your **Beast of Reincarnation save** first. The Steam listing includes Steam Cloud, which is useful when moving between PCs, but cloud synchronization is not the same thing as a manual backup or a promise that every damaged local file can be repaired. A careful copy gives you a fallback before a risky experiment; it does not replace the game's own save system.
 
-This guide is a safety routine, not a claim about an unpublished save-file location or a guaranteed recovery tool. The public store listing confirms Steam Cloud and single-player support. The checked-in patch record also documents a specific save-data degradation issue in an older build, so version checking matters. Keep the game's current patch notes beside this page, and use the exact menu text your platform displays.
+This guide is a safety routine, not a claim about an unpublished save-file location or a guaranteed recovery tool. The public store listing confirms Steam Cloud and single-player support. The checked-in patch record also documents a specific save-data degradation issue in an older build, so version checking matters. As of December 13, 2026 the last regularly scheduled post-launch update is the October 25, 2026 patch labelled **v1.013.000 on PS5** and **v1.1.02 on Xbox Series X|S and Steam**; no December patch has been published in the tracked official index. Keep the game's current patch notes beside this page, and use the exact menu text your platform displays.
 
 <figure>
   <img src="/images/beast-of-reincarnation-emma-koo-river-exploration.webp" alt="Emma and Koo exploring a river route in Beast of Reincarnation" width="1600" height="900" loading="lazy" decoding="async" />
@@ -33,6 +34,28 @@ These situations are easy to confuse, but they need different responses:
 - **A new-playthrough decision:** New Game Plus or a chapter transition may change what you can access even when the file is healthy.
 
 Do not delete files or repeatedly launch the game until you know which category applies. If Steam reports two different timestamps, stop and compare them before selecting either version. Choosing the wrong side of a cloud conflict can replace the copy you meant to preserve.
+
+| Situation | Signal to look for | First response |
+| --- | --- | --- |
+| Cloud conflict | Two different timestamps or a local-vs-cloud prompt | Stop, compare timestamps, identify the most recently used device before choosing either side |
+| Crash on launch | Application closes; save may still load afterward | Relaunch once, then check whether the last save loads before touching files |
+| Progression problem | Save loads but a quest, travel action or character state is wrong | Record the version, region and exact step; do not overwrite the slot to test another |
+| Older-build save degradation | A documented fault in an outdated build affecting future save performance | Update first, keep a dated backup, and record whether the fault reproduces |
+| New Game Plus decision | A second run may change what is accessible even on a healthy file | Back up, then confirm carryover from the new file rather than from memory |
+
+The table is a decision aid, not a diagnosis. The same visible symptom can come from a cloud conflict, an old known issue, or a new problem on a different build, which is why the next step is always to establish the installed version.
+
+## Check the installed build before you back up
+
+A backup is only useful alongside the version that produced it. Fictions says the October 25, 2026 update can download on launch for both digital and disc copies, and that the version is displayed in the **bottom-right corner of the title screen**. The publisher's notes list three labels for the same update, checked against the official patch index on December 13, 2026:
+
+| Platform | Build label in the official notes |
+| --- | --- |
+| PS5 | **v1.013.000** |
+| Xbox Series X\|S | **v1.1.02** |
+| Steam | **v1.1.02** |
+
+On the Xbox app for PC, check the installed title-screen version and use the update offered by the app; the notes list no independent version number for it. If the title screen still shows an older label on a listed platform, check that platform's downloads or update menu while the game is closed. An August-dated support article with older build numbers predates this patch. Record the label, the platform and the date in your backup folder name. Do not describe a save as "current build" from a launcher's library screen alone: the title-screen label is the one the publisher publishes. For the full change list, use the [v1.1.02 update guide](/guides/beast-reincarnation-v1-1-02-update-guide/); this page only uses the build label to keep recovery notes versioned.
 
 ## Make a safe manual backup on PC
 
@@ -65,7 +88,18 @@ Do not deliberately repeat a trigger described as degrading save data on your on
 
 ## Back up before New Game Plus or a major story step
 
-The existing [New Game Plus guide](/guides/new-game-plus-guide/) separates an official feature list from a player-maintained outline of carry-over behavior. Because the source itself is marked as a work in progress, keep your save before choosing a second run. Record the completion state you care about: achievements, collectibles, weapons, seedlings, and any open region checklist. A backup cannot reverse an in-game choice if the game intentionally saves over the same slot, but it gives you a reference copy before you test what the current version does.
+The existing [New Game Plus guide](/guides/new-game-plus-guide/) separates an official feature list from a player-maintained outline of carry-over behavior. Because that player source is marked as a work in progress, keep your save before choosing a second run. Record the completion state you care about: achievements, collectibles, weapons, seedlings, and any open region checklist. A backup cannot reverse an in-game choice if the game intentionally saves over the same slot, but it gives you a reference copy before you test what the current version does.
+
+The October 25, 2026 update adds a firmer boundary for that test. The official notes say the update supports carrying **equipment, outfits and skins** into a New Game Plus start. That is three named categories, not a promise that every collectible, quest flag or story choice transfers. Use the named list as the expected result and keep a separate note for anything else you care about:
+
+| Category | What the current patch notes say | What to do before starting |
+| --- | --- | --- |
+| Equipment | Named as carried into New Game Plus | Write down one equipped weapon as a comparison point, then inspect the equipment menu on the new file |
+| Outfits | Named as carried into New Game Plus | Note one unlocked outfit and check the first accessible outfit menu after the transition |
+| Skins | Named as carried into New Game Plus | Record the cosmetic options you have unlocked before the run |
+| Collectibles, quest flags, story choices | Not named in the carryover statement | Do not assume they carry; verify each on the new file and keep your pre-transition checklist |
+
+The optional story-progression shortcut introduced in an earlier update can speed up a repeat run, but it may also affect achievements tied to skipped zones. If completion matters, compare the route with the [chapter guide](/walkthrough/) before using it. The [v1.1.02 update guide](/guides/beast-reincarnation-v1-1-02-update-guide/) covers the patch's other changes; this page keeps the focus on what to protect and what to verify on the save itself. The [NG+ growth route](/guides/beast-reincarnation-new-game-plus-growth-route/) is about progression ordering after the transition, not about file safety.
 
 Before a major transition, use this short checklist:
 
@@ -86,8 +120,24 @@ If you have a backup, make a copy of the backup before attempting a restore so t
 
 For a support report, include the platform, game version, approximate last successful save time, what happened immediately before the problem, and whether a cloud synchronization prompt appeared. Remove account identifiers and private information from any screenshot you share publicly. Keep the original files untouched until the support process is complete.
 
+## Ordered recovery after an update or a New Game Plus start
+
+When a save looks wrong on the current build, work through these steps in order. Each one is reversible and gives you information before the next:
+
+1. **Confirm the build label on the title screen.** An older label means the update did not install, which is a different problem from a damaged save. Do not restore a backup until the version is right.
+2. **Relaunch once and load the last save.** A crash or a menu stall can be a one-off session fault. Note whether the same step reproduces it.
+3. **Check the platform's cloud status and the account or console profile in use.** A wrong account or an unresolved conflict presents as a "missing" save.
+4. **Inspect slots without overwriting.** If several slots exist, look at each before testing one on top of another.
+5. **Compare against your dated backup outside the live save folder.** Copy the backup before any restore so both the original backup and the current state survive.
+6. **Restore only through a platform-supported process**, then verify that the game continues normally before deleting older copies.
+7. **If the fault repeats, record the platform, build label, region and exact input sequence** before trying fixes. A reproducible report is more useful than changing several settings at once.
+
+Two specific current-build signals are worth separating. The October patch names some freeze or soft-lock inputs in the bed menu and a camera or progression stall after Kagura; if one of those repeats on the updated build, record the menu, the input and whether loading the same save reproduces it. That is a progression-stall report, not automatically a corrupted file. Likewise, a control change in the same update made guard a held input; a "save problem" reported right after the patch can be an input-habit problem instead. The [PC crash triage guide](/guides/beast-of-reincarnation-pc-crash-triage/) covers a separate troubleshooting workflow.
+
 ## What this guide can and cannot promise
 
 Steam confirms that its version has Steam Cloud, but it does not publish a universal save path, a guarantee against corruption, a detailed conflict-resolution policy for this game, or cross-platform transfer. The v1.0.10 notes confirm a specific past degradation issue, but a patch note is not proof that every later build has the same behavior. The safe recommendation is therefore simple: keep one untouched copy before a consequential experiment, record your version, and use platform-supported recovery steps rather than guessing at filenames.
+
+What still works unchanged: closing the game before copying, recording the build label and date, keeping the original intact, comparing cloud timestamps before choosing a side, and restoring only through a platform-supported process. These routines do not depend on a patch and remain valid on v1.1.02 / v1.013.000. What changed is the version context: the v1.0.10 degradation description is now a historical note about an older build, the current official notes name three New Game Plus carryover categories instead of a full transfer list, and the title-screen build label is the version reference to record. That is why this page now starts from the installed build and ends with an ordered recovery sequence rather than treating every save symptom as the same old fault.
 
 For current technical problems, continue with [PC performance and settings fixes](/guides/pc-performance-settings-fixes/) or the dated [patch notes index](/guides/patch-notes/). For second-playthrough expectations, use the [New Game Plus page](/guides/new-game-plus-guide/) and preserve your own evidence separately from community assumptions.
