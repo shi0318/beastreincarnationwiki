@@ -37,7 +37,7 @@ Do not reset a save just to see the new options. Visit a campsite or the Bed Men
 
 ## Use Growth Boost as a return-trip tool
 
-The Grow Chamber's new **Growth Boost** is earned through defeating enemies and can speed up crop growth. Treat it as a limited convenience rather than a permanent passive multiplier. Before spending a use, check which crop is already planted, whether the next visit is likely to be a long exploration segment, and whether the crop has a recipe or upgrade purpose you actually need. If you are about to leave the Cleanse Walker for only a short errand, waiting may be more efficient than boosting a nearly finished crop.
+The Grow Chamber's new **Growth Boost** is earned through defeating enemies and can speed up crop growth. Treat it as a limited convenience rather than a permanent passive multiplier. Before spending a use, check which crop is already planted, whether the next visit is likely to be a long exploration segment, and whether the crop has a recipe or upgrade purpose you actually need. If you are about to leave the Cleanse Walker for only a short errand, waiting may be more efficient than boosting a nearly finished crop. For the full spend-or-wait decision table, see the [Growth Boost decisions guide](/guides/beast-of-reincarnation-growth-boost-decisions/).
 
 The same patch improves the chamber's **Auto** behavior: when Auto is enabled and you own seeds, at least one seed is guaranteed to be planted. That does not mean every seed is planted or that every crop is immediately ready. After returning, verify the actual plot state and inventory before planning a recipe around it. If the chamber appears empty, check that you have seeds and that Auto is turned on before assuming the patch failed.
 
