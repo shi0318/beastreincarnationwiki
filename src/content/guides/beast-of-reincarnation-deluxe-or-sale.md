@@ -16,6 +16,8 @@ updateDate: "2026-10-15"
 
 Should you buy the Deluxe Edition of Beast of Reincarnation, or just the base game – and is now the time? Here is exactly what each option contains.
 
+
+For the separate 55-track soundtrack and its January 4, 2027 introductory price, see the [soundtrack December offer guide](/guides/beast-of-reincarnation-ost-december-sale/).
 ## What you get
 
 | Option | Price (Steam, US) | Contents |
