@@ -28,7 +28,7 @@ The page records three separate products that are easy to confuse:
 
 - **The base game** — the action RPG, on sale in December 2026 at stores such as the Microsoft Store and Steam.
 - **The soundtrack DLC** — the 55-track music release with its own introductory discount and base-game-owner discount.
-- **The Deluxe edition** — a separate product whose DLC entitlement has its own <a href="/guides/deluxe-dlc-entitlement-fix-guide/">entitlement fix guide</a> on this site.
+- **The Deluxe edition** — a separate product whose DLC entitlement has its own <a href="/guides/deluxe-dlc-entitlement-fix-guide/">entitlement fix guide</a> on this site. For the December 21 base-game, Deluxe DLC and soundtrack three-product comparison, see the <a href="/guides/beast-of-reincarnation-winter-sale-dlc-checks/">Winter Sale DLC checks</a>.
 
 Buying the soundtrack is not a gameplay upgrade. It does not change the <a href="/guides/beast-reincarnation-v1-1-02-update-guide/">v1.1.02 build</a>, the Grow Chamber, or the <a href="/guides/beast-of-reincarnation-save-safety-guide/">save-safety routine</a>.
 
