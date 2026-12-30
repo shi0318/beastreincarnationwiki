@@ -56,3 +56,4 @@ If you want a parry-and-companion action RPG and you enjoy higher difficulties, 
 - [October 25 review snapshot](/guides/beast-of-reincarnation-reviews-october-25/)
 - [Should you buy?](/guides/should-you-buy-player-reception/)
 - [Is the loop repetitive?](/guides/beast-of-reincarnation-repetitive-loop/)
+- [Director on early pacing and the comfort patch](/guides/beast-of-reincarnation-director-pacing-reflection/)
